@@ -25,7 +25,7 @@
     "vue3-image-preview": "^0.2.7"
   },
   "devDependencies": {
-    "@vitejs/plugin-legacy": "^6.0.0",
+    "@vitejs/plugin-legacy": "^4.0.0",
     "@vitejs/plugin-vue": "^4.0.0",
     "@vitejs/plugin-vue-jsx": "^3.0.0",
     "terser": "^5.37.0",
